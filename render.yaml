@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: pvpvc-server
+    runtime: node
+    plan: free
+    buildCommand: echo ok
+    startCommand: node server.js
+    healthCheckPath: /
+    envVars:
+      - key: VC_KEY
+        sync: false
+      - key: VC_TOPIC
+        sync: false
